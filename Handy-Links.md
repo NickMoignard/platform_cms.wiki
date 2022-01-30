@@ -1,4 +1,4 @@
-# Handy Links
+## Tutorials
 
 [Dokku: Strapi + PostgreSQL](https://grahambailey.io/deploy-strapi-with-dokku/)
 
@@ -8,4 +8,6 @@
 
 [Dokku: Github Actions](https://dokku.com/docs~v0.24.8/deployment/continuous-integration/github-actions/)
 
-[Dokku: Github Action Repo](https://github.com/dokku/github-action)
+## Repos
+
+[Dokku: Github Action](https://github.com/dokku/github-action)
